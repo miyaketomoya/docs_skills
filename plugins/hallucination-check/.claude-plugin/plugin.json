@@ -1,0 +1,8 @@
+{
+  "name": "hallucination-check",
+  "description": "文書中の根拠が明らかでない事実主張を検出・仕分けし、裏取りレポートを作成するスキル",
+  "version": "0.1.0",
+  "author": {
+    "name": "miyaketomoya"
+  }
+}

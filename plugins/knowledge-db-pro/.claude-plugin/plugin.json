@@ -1,0 +1,8 @@
+{
+  "name": "knowledge-db-pro",
+  "description": "調査結果をSQLite+FTS5全文検索の知見DBに蓄積・検索するスキル(発展版)",
+  "version": "0.1.0",
+  "author": {
+    "name": "miyaketomoya"
+  }
+}

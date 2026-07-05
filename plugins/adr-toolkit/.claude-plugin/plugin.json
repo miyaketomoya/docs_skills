@@ -1,0 +1,8 @@
+{
+  "name": "adr-toolkit",
+  "description": "ADRのインタビュー形式での共同執筆(adr-author)と論理整合性レビュー(adr-review)のスキルセット",
+  "version": "0.1.0",
+  "author": {
+    "name": "miyaketomoya"
+  }
+}

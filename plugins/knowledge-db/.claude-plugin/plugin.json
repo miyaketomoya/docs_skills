@@ -1,0 +1,8 @@
+{
+  "name": "knowledge-db",
+  "description": "調査結果をMarkdownベースの知見DBに蓄積・検索するスキル(シンプル版)",
+  "version": "0.1.0",
+  "author": {
+    "name": "miyaketomoya"
+  }
+}

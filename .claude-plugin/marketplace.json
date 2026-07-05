@@ -1,0 +1,40 @@
+{
+  "name": "docs-skills",
+  "owner": {
+    "name": "miyaketomoya"
+  },
+  "metadata": {
+    "description": "ドキュメント作成・レビューと調査知見の蓄積を支援するClaude Codeスキル集",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "adr-toolkit",
+      "source": "./plugins/adr-toolkit",
+      "description": "ADR(Architecture Decision Record)のインタビュー形式での共同執筆(adr-author)と、Why-Chain・トレーサビリティ検証による厳密レビュー(adr-review)",
+      "version": "0.1.0",
+      "keywords": ["adr", "architecture", "decision-record", "review", "documentation"]
+    },
+    {
+      "name": "hallucination-check",
+      "source": "./plugins/hallucination-check",
+      "description": "文書に含まれる「根拠が明らかでない事実の主張」を検出し、ユーザーと仕分けして裏取りレポートを作成",
+      "version": "0.1.0",
+      "keywords": ["fact-check", "hallucination", "verification", "documentation"]
+    },
+    {
+      "name": "knowledge-db",
+      "source": "./plugins/knowledge-db",
+      "description": "調査結果をMarkdownベースの知見DBに蓄積・検索(シンプル版)。knowledge-db-proとは併用不可",
+      "version": "0.1.0",
+      "keywords": ["knowledge", "research", "markdown", "database"]
+    },
+    {
+      "name": "knowledge-db-pro",
+      "source": "./plugins/knowledge-db-pro",
+      "description": "調査結果をSQLite+FTS5全文検索の知見DBに蓄積・検索(発展版)。knowledge-dbとは併用不可",
+      "version": "0.1.0",
+      "keywords": ["knowledge", "research", "sqlite", "fts5", "database"]
+    }
+  ]
+}
